@@ -598,7 +598,7 @@ class _ResizeHandle extends StatelessWidget {
             child: Container(
               width: 2,
               height: height * 0.62,
-              color: Colors.black.withOpacity(0.55),
+              color: Colors.black.withValues(alpha: 0.55),
             ),
           ),
         ),

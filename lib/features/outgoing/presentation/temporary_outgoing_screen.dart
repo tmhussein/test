@@ -168,9 +168,9 @@ Widget _paginationBar() {
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
             decoration: BoxDecoration(
-              color: scheme.primaryContainer.withOpacity(0.28),
+              color: scheme.primaryContainer.withValues(alpha: 0.28),
               borderRadius: BorderRadius.circular(999),
-              border: Border.all(color: scheme.primary.withOpacity(0.22)),
+              border: Border.all(color: scheme.primary.withValues(alpha: 0.22)),
             ),
             child: Row(
               mainAxisSize: MainAxisSize.min,
@@ -188,9 +188,9 @@ Widget _paginationBar() {
           Container(
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
             decoration: BoxDecoration(
-              color: scheme.surfaceVariant.withOpacity(0.6),
+              color: scheme.surfaceContainerHighest.withValues(alpha: 0.6),
               borderRadius: BorderRadius.circular(999),
-              border: Border.all(color: scheme.onSurfaceVariant.withOpacity(0.22)),
+              border: Border.all(color: scheme.onSurfaceVariant.withValues(alpha: 0.22)),
             ),
             child: Text(
               '+$more أخرى',

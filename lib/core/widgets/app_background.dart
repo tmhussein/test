@@ -56,21 +56,21 @@ class _GlowPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final paint = Paint()..style = PaintingStyle.fill;
 
-    paint.color = palette.glow2.withOpacity(0.22);
+    paint.color = palette.glow2.withValues(alpha: 0.22);
     canvas.drawCircle(
       Offset(size.width * 0.15, size.height * 0.18),
       size.shortestSide * 0.28,
       paint,
     );
 
-    paint.color = palette.glow1.withOpacity(0.20);
+    paint.color = palette.glow1.withValues(alpha: 0.20);
     canvas.drawCircle(
       Offset(size.width * 0.82, size.height * 0.82),
       size.shortestSide * 0.34,
       paint,
     );
 
-    paint.color = palette.seed.withOpacity(0.10);
+    paint.color = palette.seed.withValues(alpha: 0.10);
     canvas.drawCircle(
       Offset(size.width * 0.55, size.height * 0.35),
       size.shortestSide * 0.22,

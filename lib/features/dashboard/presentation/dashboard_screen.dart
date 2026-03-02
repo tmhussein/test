@@ -209,7 +209,7 @@ class _DashTile extends StatelessWidget {
       elevation: 2,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),
-        side: BorderSide(color: scheme.outlineVariant.withOpacity(0.6)),
+        side: BorderSide(color: scheme.outlineVariant.withValues(alpha: 0.6)),
       ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
@@ -223,9 +223,9 @@ class _DashTile extends StatelessWidget {
                 height: 58,
                 width: 58,
                 decoration: BoxDecoration(
-                  color: scheme.surfaceVariant.withOpacity(0.55),
+                  color: scheme.surfaceContainerHighest.withValues(alpha: 0.55),
                   borderRadius: BorderRadius.circular(16),
-                  border: Border.all(color: scheme.outlineVariant.withOpacity(0.55)),
+                  border: Border.all(color: scheme.outlineVariant.withValues(alpha: 0.55)),
                 ),
                 child: Icon(icon, size: 30, color: scheme.onSurface),
               ),

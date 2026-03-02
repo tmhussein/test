@@ -388,7 +388,7 @@ class _IncomingScreenState extends State<IncomingScreen> {
                   showCheckboxColumn: false,
                   columnSpacing: 14,
                   headingRowColor: WidgetStatePropertyAll(
-                    scheme.surfaceVariant.withOpacity(0.5),
+                    scheme.surfaceContainerHighest.withValues(alpha: 0.5),
                   ),
                   headingTextStyle: TextStyle(
                     fontWeight: FontWeight.w900,
@@ -1126,7 +1126,7 @@ class _IncomingDocScreenState extends State<IncomingDocScreen> {
 
       return Card(
         elevation: 1,
-        color: scheme.surfaceVariant.withOpacity(0.35),
+        color: scheme.surfaceContainerHighest.withValues(alpha: 0.35),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
         child: Padding(
           padding: const EdgeInsets.all(12),

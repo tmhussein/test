@@ -1,4 +1,5 @@
 // lib/features/movements/data/movements_dao.dart
+import 'package:sqflite_common/sqlite_api.dart' show Database;
 import 'package:taam_warehouse/database/database_service.dart';
 import 'package:taam_warehouse/features/items/data/items_dao.dart';
 
@@ -77,7 +78,7 @@ class MovementRow {
 
 class MovementsDao {
   MovementsDao();
-  final _db = DatabaseService.instance.db;
+  Database get _db => DatabaseService.instance.db;
 
   Future<int> countMovements({
     required int departmentId,

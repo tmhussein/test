@@ -1,4 +1,5 @@
 // lib/features/stock/data/stock_dao.dart
+import 'package:sqflite_common/sqlite_api.dart' show Database;
 import 'package:taam_warehouse/database/database_service.dart';
 import 'package:taam_warehouse/features/items/data/items_dao.dart';
 
@@ -55,7 +56,7 @@ class StockRow {
 
 class StockDao {
   StockDao();
-  final _db = DatabaseService.instance.db;
+  Database get _db => DatabaseService.instance.db;
 
   Future<int> countStock({
     required int departmentId,

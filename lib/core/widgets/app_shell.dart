@@ -47,13 +47,13 @@ class _AppShellState extends State<AppShell> {
         border: Border(
           left: isRtl
               ? BorderSide(
-                  color: scheme.outlineVariant.withOpacity(0.7),
+                  color: scheme.outlineVariant.withValues(alpha: 0.7),
                   width: 1,
                 )
               : BorderSide.none,
           right: !isRtl
               ? BorderSide(
-                  color: scheme.outlineVariant.withOpacity(0.7),
+                  color: scheme.outlineVariant.withValues(alpha: 0.7),
                   width: 1,
                 )
               : BorderSide.none,
@@ -71,9 +71,9 @@ class _AppShellState extends State<AppShell> {
                     child: Container(
                       padding: const EdgeInsets.all(10),
                       decoration: BoxDecoration(
-                        color: scheme.surfaceVariant.withOpacity(0.5),
+                        color: scheme.surfaceContainerHighest.withValues(alpha: 0.5),
                         border: Border.all(
-                          color: scheme.outlineVariant.withOpacity(0.5),
+                          color: scheme.outlineVariant.withValues(alpha: 0.5),
                         ),
                       ),
                       child: Image.asset(
@@ -116,7 +116,7 @@ class _AppShellState extends State<AppShell> {
               padding: const EdgeInsets.symmetric(horizontal: 14),
               child: Container(
                 height: 1,
-                color: scheme.outlineVariant.withOpacity(0.55),
+                color: scheme.outlineVariant.withValues(alpha: 0.55),
               ),
             ),
             const SizedBox(height: 10),
@@ -275,8 +275,8 @@ class _SidebarTile extends StatelessWidget {
     final fg = selected ? scheme.onPrimaryContainer : scheme.onSurfaceVariant;
 
     final borderColor = selected
-        ? scheme.primary.withOpacity(0.35)
-        : scheme.outlineVariant.withOpacity(0.35);
+        ? scheme.primary.withValues(alpha: 0.35)
+        : scheme.outlineVariant.withValues(alpha: 0.35);
 
     return Material(
       color: Colors.transparent,
@@ -293,7 +293,7 @@ class _SidebarTile extends StatelessWidget {
             boxShadow: selected
                 ? [
                     BoxShadow(
-                      color: scheme.shadow.withOpacity(0.08),
+                      color: scheme.shadow.withValues(alpha: 0.08),
                       blurRadius: 10,
                       offset: const Offset(0, 4),
                     ),
@@ -321,7 +321,7 @@ class _SidebarTile extends StatelessWidget {
                   dir == TextDirection.rtl
                       ? Icons.chevron_left_rounded
                       : Icons.chevron_right_rounded,
-                  color: fg.withOpacity(0.85),
+                  color: fg.withValues(alpha: 0.85),
                   size: 20,
                 ),
             ],

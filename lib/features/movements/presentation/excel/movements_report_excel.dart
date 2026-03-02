@@ -1,4 +1,4 @@
-// lib/features/stock/presentation/excel/stock_report_excel.dart
+// lib/features/movements/presentation/excel/movements_report_excel.dart
 import 'dart:convert';
 
 import 'package:archive/archive.dart';

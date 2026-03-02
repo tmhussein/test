@@ -385,8 +385,6 @@ class OutgoingDao {
 
     if (qty <= 0) throw ArgumentError('الكمية يجب أن تكون أكبر من صفر.');
 
-    if (qty <= 0) throw ArgumentError('الكمية يجب أن تكون أكبر من صفر.');
-
     // الصادر يجب أن يكون من مادة موجودة مسبقًا في الوارد.
     // ونضمن توحيد (الوحدة + الكود) حتى لا ينقسم المخزن إلى صفين لنفس المادة.
     final incoming = await _latestIncomingMetaForItemName(name);
@@ -598,6 +596,7 @@ class OutgoingDao {
     await txn.insert('outgoing_lines', {
       'doc_id': docId,
       'item_name': itemName.trim(),
+      'item_name_key': ItemsDao.normalizeNameKey(itemName.trim()) ?? itemName.trim().toLowerCase(),
       'item_code_key': codeKey,
       'item_code_display': displayCode,
       'qty': qtyV,

@@ -603,9 +603,9 @@ Future<void> _addLine() async {
                                     child: Container(
                                       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                                       decoration: BoxDecoration(
-                                        color: scheme.surfaceVariant.withOpacity(0.35),
+                                        color: scheme.surfaceContainerHighest.withValues(alpha: 0.35),
                                         borderRadius: BorderRadius.circular(12),
-                                        border: Border.all(color: scheme.outlineVariant.withOpacity(0.4)),
+                                        border: Border.all(color: scheme.outlineVariant.withValues(alpha: 0.4)),
                                       ),
                                       child: Row(
                                         children: [

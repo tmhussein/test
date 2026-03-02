@@ -48,7 +48,7 @@ class DocListCard extends StatelessWidget {
               width: 40,
               height: 40,
               decoration: BoxDecoration(
-                color: scheme.surfaceVariant.withOpacity(0.6),
+                color: scheme.surfaceContainerHighest.withValues(alpha: 0.6),
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Icon(leadingIcon, color: scheme.primary),
@@ -129,7 +129,7 @@ class _Chip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final bg = color?.withOpacity(0.14) ?? scheme.secondaryContainer.withOpacity(0.6);
+    final bg = color?.withValues(alpha: 0.14) ?? scheme.secondaryContainer.withValues(alpha: 0.6);
     final fg = color ?? scheme.onSecondaryContainer;
 
     return Container(
@@ -137,7 +137,7 @@ class _Chip extends StatelessWidget {
       decoration: BoxDecoration(
         color: bg,
         borderRadius: BorderRadius.circular(999),
-        border: Border.all(color: fg.withOpacity(0.22)),
+        border: Border.all(color: fg.withValues(alpha: 0.22)),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,

@@ -132,7 +132,7 @@ class AppTheme {
           indicatorColor: scheme.secondaryContainer,
           selectedIconTheme: IconThemeData(color: scheme.onSurface, size: 22),
           unselectedIconTheme: IconThemeData(
-            color: scheme.onSurface.withOpacity(0.65),
+            color: scheme.onSurface.withValues(alpha: 0.65),
             size: 22,
           ),
           selectedLabelTextStyle: t(
@@ -141,7 +141,7 @@ class AppTheme {
             fontSize: 13,
           ),
           unselectedLabelTextStyle: t(
-            color: scheme.onSurface.withOpacity(0.65),
+            color: scheme.onSurface.withValues(alpha: 0.65),
             fontWeight: FontWeight.w800,
             fontSize: 12,
           ),
@@ -158,7 +158,7 @@ class AppTheme {
             fontWeight: FontWeight.w700,
           ),
           headingRowColor: WidgetStatePropertyAll(
-            scheme.surfaceVariant.withOpacity(0.55),
+            scheme.surfaceContainerHighest.withValues(alpha: 0.55),
           ),
           dividerThickness: 0.6,
         ),
@@ -182,11 +182,12 @@ class AppTheme {
     final isDark = brightness == Brightness.dark;
 
     final glassSurface =
-        isDark ? scheme.surface.withOpacity(0.18) : scheme.surface.withOpacity(0.86);
+        isDark ? scheme.surface.withValues(alpha: 0.18) : scheme.surface.withValues(alpha: 0.86);
     final glassSurface2 =
-        isDark ? scheme.surface.withOpacity(0.24) : scheme.surface.withOpacity(0.92);
-    final glassBorder =
-        isDark ? scheme.onSurface.withOpacity(0.14) : scheme.onSurface.withOpacity(0.10);
+        isDark ? scheme.surface.withValues(alpha: 0.24) : scheme.surface.withValues(alpha: 0.92);
+    final glassBorder = isDark
+        ? scheme.onSurface.withValues(alpha: 0.14)
+        : scheme.onSurface.withValues(alpha: 0.10);
 
     final rounded12 = RoundedRectangleBorder(
       borderRadius: BorderRadius.circular(14),
@@ -254,8 +255,8 @@ class AppTheme {
           borderSide: BorderSide(color: scheme.primary, width: 1.4),
         ),
         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-        labelStyle: tt(color: scheme.onSurface.withOpacity(0.85)),
-        hintStyle: tt(color: scheme.onSurface.withOpacity(0.55)),
+        labelStyle: tt(color: scheme.onSurface.withValues(alpha: 0.85)),
+        hintStyle: tt(color: scheme.onSurface.withValues(alpha: 0.55)),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
@@ -284,22 +285,23 @@ class AppTheme {
         ),
       ),
       dividerTheme: DividerThemeData(
-        color: scheme.onSurface.withOpacity(isDark ? 0.12 : 0.10),
+        color: scheme.onSurface.withValues(alpha: isDark ? 0.12 : 0.10),
         thickness: 1,
         space: 1,
       ),
       navigationRailTheme: NavigationRailThemeData(
         backgroundColor: glassSurface,
-        indicatorColor: scheme.primary.withOpacity(isDark ? 0.25 : 0.18),
+        indicatorColor: scheme.primary.withValues(alpha: isDark ? 0.25 : 0.18),
         selectedIconTheme: IconThemeData(color: scheme.onSurface, size: 22),
-        unselectedIconTheme: IconThemeData(color: scheme.onSurface.withOpacity(0.75), size: 22),
+        unselectedIconTheme:
+            IconThemeData(color: scheme.onSurface.withValues(alpha: 0.75), size: 22),
         selectedLabelTextStyle: tt(
           color: scheme.onSurface,
           fontWeight: FontWeight.w900,
           fontSize: 13,
         ),
         unselectedLabelTextStyle: tt(
-          color: scheme.onSurface.withOpacity(0.75),
+          color: scheme.onSurface.withValues(alpha: 0.75),
           fontWeight: FontWeight.w800,
           fontSize: 12,
         ),
@@ -309,7 +311,7 @@ class AppTheme {
         headingTextStyle: tt(color: scheme.onSurface, fontWeight: FontWeight.w900),
         dataTextStyle: tt(color: scheme.onSurface, fontWeight: FontWeight.w700),
         headingRowColor: WidgetStatePropertyAll(
-          scheme.surfaceVariant.withOpacity(isDark ? 0.25 : 0.35),
+          scheme.surfaceContainerHighest.withValues(alpha: isDark ? 0.25 : 0.35),
         ),
         dividerThickness: 0.6,
       ),

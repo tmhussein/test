@@ -125,7 +125,7 @@ class _PaletteTile extends StatelessWidget {
                         BoxShadow(
                           blurRadius: 18,
                           spreadRadius: 1,
-                          color: palette.glow1.withOpacity(0.35),
+                          color: palette.glow1.withValues(alpha: 0.35),
                         ),
                       ],
               ),
