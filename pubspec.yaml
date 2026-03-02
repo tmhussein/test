@@ -1,0 +1,65 @@
+name: taam_warehouse
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Windows/Desktop DB
+  sqflite_common_ffi: ^2.3.4
+  path: ^1.9.0
+  path_provider: ^2.1.5
+
+  # UI helpers
+  intl: ^0.20.2
+  flutter_typeahead: ^5.2.0
+
+  # Backup folder picker (Windows supported)
+  file_picker: ^8.1.7
+
+  # PDF Export
+  pdf: ^3.11.0
+  excel: ^4.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/taam_logo.png
+
+    # ضروري لتصدير PDF (عربي + إنجليزي) عبر rootBundle.load داخل dart_pdf
+    - assets/fonts/Cairo-Regular.ttf
+    - assets/fonts/Cairo-Bold.ttf
+
+    # متروك للتوافق/الاستخدامات الأخرى داخل التطبيق
+    - assets/fonts/NotoKufiArabic-Regular.ttf
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+
+    - family: NotoKufiArabic
+      fonts:
+        - asset: assets/fonts/NotoKufiArabic-Regular.ttf
+          weight: 400
